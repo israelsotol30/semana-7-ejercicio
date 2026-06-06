@@ -1,0 +1,39 @@
+#ejemplo de clases con atributos y metodos en pseudocodigo
+
+clase Persona
+identificacion
+nombre
+apellido
+fecha_de_nacimiento
+
+MostrarNombreCompleto
+MostrarEdad
+
+juan
+pedro
+vane
+eve
+
+clase Automovil
+tipo_combustible
+cilindraje_motor
+marca
+numero_puertas
+
+avanzar
+acelerar
+retroceder
+frenar
+
+mazda
+chevrolet
+donfeng
+volkswagen
+
+Producto
+nombre
+stock
+marca
+precio
+codigo
+
